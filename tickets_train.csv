@@ -1,0 +1,592 @@
+text,priority,label
+"richiesta informazioni, blocca programmi legittimi e ne ho bisogno entro oggi",2.3333333333333335,t
+"errore 500 durante il salvataggio fattura, i dati di fatturazione sono errati, richiedo copia dei dati e non è urgente ma vorrei risolvere",1.3333333333333333,am
+"qualcosa non funziona, mi da: licenza non riconosciuta e attendo vostra risposta, spero che il mio messaggio sia abbastanza esaustivo",2.0,t
+"problema non ancora risolto, avrei bisogno di un preventivo per la mia azienda entro oggi e mi servirebbe il prima possibile",2.3333333333333335,com
+"problemi, mi dice:servizio disattivato automaticamente e potete verificare quando possibile?",1.6666666666666667,t
+"buongiorno, devo segnalare alcune problematiche, cade continuamente la connessione e ne ho bisogno entro oggi",2.3333333333333335,t
+"pagamento, l'importo non corrisponde, errore, è da rivedere e attendo vostra risposta, spero che il mio messaggio sia abbastanza esaustivo",1.6666666666666667,am
+"manca la firma, non trovo la fattura del mese scorso,è possibile richiedere una copia? e saluti",1.0,am
+"buonasera, pagamento registrato ma servizio non attivo e ne ho bisogno entro oggi",2.0,am
+"egregio direttore , avrei bisogno di un preventivo per la mia azienda entro oggi e distinti saluti",1.6666666666666667,com
+"errore 500 durante il salvataggio fattura, il sistema segnala un attacco e potete verificare quando possibile?",2.0,t
+"omissione dati, mi da: licenza non riconosciuta e è abbastanza urgente",2.0,t
+"necessito copia fattura, mi da: licenza non riconosciuta e ne potete parlare con l'ufficio tecnico informatico? buonasera",2.0,t
+"ritardo pagamento, pagamento temporaneamente rifiutato e mi servirebbe il prima possibile",1.6666666666666667,am
+"richiesta di documentazione via mail, succede qualcosa di strano, potete mandare un tecnico? preferirei parlarne a voce e da ieri non funziona",2.0,t
+"necessito copia fattura, mi dice:servizio disattivato automaticamente e attendo vostra risposta, spero che il mio messaggio sia abbastanza esaustivo",2.3333333333333335,t
+"account bloccato , potrei avere informazioni sui vostri abbonamenti? e potete verificare quando possibile?",1.6666666666666667,com
+"problema non ancora risolto, mi interessa la proposta sul sito e non è urgente ma vorrei risolvere",1.3333333333333333,com
+"account bloccato , mi dice:servizio disattivato automaticamente e non è urgente ma vorrei risolvere",2.0,t
+"fattura, mi interessa passare al piano aziendale e grazie e scusate per il disturbo",1.3333333333333333,am
+"richiesta di documentazione via mail, potrei avere informazioni sui vostri abbonamenti? e non è la prima volta che succede",1.3333333333333333,com
+"ritardo pagamento, vorrei sapere se ci sono sconti sul rinnovo e potete verificare quando possibile?",1.3333333333333333,am
+"errore 500 durante il salvataggio fattura, scansione troppo lenta e non è la prima volta che succede",1.6666666666666667,t
+"pagamento, i dati di fatturazione sono errati, richiedo copia dei dati e non è la prima volta che succede",1.6666666666666667,am
+"richiesta di documentazione via mail, mi interessa passare al piano aziendale e grazie e scusate per il disturbo",1.3333333333333333,am
+"richiesta informazioni, fate anche servizi di consulenza? saremmo interessati e non è urgente ma vorrei risolvere",1.0,com
+"omissione dati, non so cosa sia successo ma si è bloccato tutto e non è urgente ma vorrei risolvere",2.0,am
+"salve, vorrei un preventivo per il vostro antivirus e per favore, fate presto",1.6666666666666667,com
+"errore 500 durante il salvataggio fattura, scansione troppo lenta e potete verificare quando possibile?",1.3333333333333333,t
+"buonasera, vorrei un preventivo per il vostro antivirus e potete verificare quando possibile?",1.0,com
+"richiesta informazioni, vorrei un preventivo per i vostri servizi e per favore, fate presto",1.6666666666666667,com
+"richiesta informazioni, vorrei attivare la versione di prova del vostro software e da qualche giorno succede questo problema",1.0,com
+"errore 500 durante il salvataggio fattura, non riesco a navigare e non è urgente ma vorrei risolvere",1.6666666666666667,t
+"pagamento, succede qualcosa di strano, potete mandare un tecnico? preferirei parlarne a voce e grazie e scusate per il disturbo",2.0,am
+"buonasera, avrei bisogno di un preventivo per la mia azienda entro oggi e per favore, fate presto",2.3333333333333335,com
+"ritardo pagamento, non trovo la fattura del mese scorso,è possibile richiedere una copia? e da qualche giorno succede questo problema",1.3333333333333333,am
+"scadenza, vorrei un preventivo per i vostri servizi e è abbastanza urgente",2.0,com
+"salve, blocca programmi legittimi e da qualche giorno succede questo problema",1.6666666666666667,t
+"richiesta informazioni, iva sbagliata e scrivete, per favore, direttamente all'ufficio amministrtivo contabile",1.6666666666666667,am
+"urgente, scansione troppo lenta e per favore, fate presto",2.3333333333333335,t
+"necessito copia fattura, vorrei attivare la versione di prova del vostro software e dovrei concludere entro oggi il contratto, ho bisogno di parlare subito ocn un referente",2.3333333333333335,com
+"errore 500 durante il salvataggio fattura, fate anche servizi di consulenza? saremmo interessati e ne ho bisogno entro oggi",2.0,com
+"fattura, succede qualcosa di strano, potete mandare un tecnico? preferirei parlarne a voce e grazie e scusate per il disturbo",1.6666666666666667,am
+"richiesta informazioni, mi interessano i vostri prodotti per la sicurezza e da ieri non funziona",1.3333333333333333,com
+"account bloccato , avrei bisogno di un preventivo per la mia azienda entro oggi e non è la prima volta che succede",2.6666666666666665,t
+"richiesta di documentazione via mail, il server non va e grazie e scusate per il disturbo",1.6666666666666667,am
+"scadenza, la fattura non è corretta e dovrei concludere entro oggi il contratto, ho bisogno di parlare subito ocn un referente",2.3333333333333335,com
+"fattura, rinnovo abbonamento non effettuato e dovrei concludere entro oggi il contratto, ho bisogno di parlare subito ocn un referente",1.6666666666666667,am
+"urgente, l'importo non corrisponde, errore, è da rivedere e da qualche giorno succede questo problema",1.6666666666666667,t
+"ritardo pagamento, iva sbagliata e attendo vostra risposta, spero che il mio messaggio sia abbastanza esaustivo",2.0,am
+"scadenza, il server non va e distinti saluti",2.3333333333333335,com
+"voorei aggiornare l'abbonamento, ho bisogno della fattura e da ieri non funziona",1.6666666666666667,am
+"ritardo pagamento, rinnovo abbonamento non effettuato e non è urgente ma vorrei risolvere",1.3333333333333333,am
+"salve, i dati di fatturazione sono errati, richiedo copia dei dati e è abbastanza urgente",1.3333333333333333,am
+"problema non ancora risolto, vorrei un preventivo per i vostri servizi e è abbastanza urgente",1.6666666666666667,t
+"pagamento, non riesco a navigare e da qualche giorno succede questo problema",1.6666666666666667,t
+"voorei aggiornare l'abbonamento, fate anche servizi di consulenza? saremmo interessati e non è la prima volta che succede",1.3333333333333333,com
+"errore 500 durante il salvataggio fattura, è tutto rallentato, così non riesco a lavorare e scrivete, per favore, direttamente all'ufficio amministrtivo contabile",2.3333333333333335,t
+"buongiorno, sarei interessato alla vostra proposta, succede qualcosa di strano, potete mandare un tecnico? preferirei parlarne a voce e potete verificare quando possibile?",1.6666666666666667,t
+"account bloccato , vorrei aggiungere più dispositivi al mio abbonamento e ne potete parlare con l'ufficio tecnico informatico? buonasera",1.6666666666666667,t
+"richiesta di documentazione via mail, è tutto rallentato, così non riesco a lavorare e saluti",1.6666666666666667,t
+"fattura, i dati di fatturazione sono errati, richiedo copia dei dati e non è urgente ma vorrei risolvere",1.0,am
+"problema non ancora risolto, mi interessano i vostri prodotti per la sicurezza e ne ho bisogno entro oggi",2.0,com
+"buonasera, fate anche servizi di consulenza? saremmo interessati e non è urgente ma vorrei risolvere",1.0,com
+"buonasera, non trovo la fattura del mese scorso,è possibile richiedere una copia? e ne ho bisogno entro oggi",1.6666666666666667,am
+"problema non ancora risolto, non so cosa sia successo ma si è bloccato tutto e non è urgente ma vorrei risolvere",2.0,t
+"problema non ancora risolto, mi interessa la proposta sul sito e distinti saluti",1.3333333333333333,com
+"problema non ancora risolto, cade continuamente la connessione e non è urgente ma vorrei risolvere",1.6666666666666667,t
+"errore 500 durante il salvataggio fattura, vorrei un preventivo per i vostri servizi e potete verificare quando possibile?",1.3333333333333333,com
+"pagamento, non riesco a navigare e il problema è serio, sono bloccati tutti i pagamenti e ho delle scadenze, fate presto",2.3333333333333335,am
+"buongiorno, devo segnalare alcune problematiche, mi interessa la proposta mandata via e-mail e scrivete, per favore, direttamente all'ufficio amministrtivo contabile",2.0,com
+"buongiorno, sarei interessato alla vostra proposta, mi da: licenza non riconosciuta e da ieri non funziona",1.6666666666666667,t
+"manca la firma, vorrei sapere se ci sono sconti sul rinnovo e scrivete, per favore, direttamente all'ufficio amministrtivo contabile",1.3333333333333333,am
+"manca la firma, vorrei attivare la versione di prova del vostro software e mi servirebbe il prima possibile",1.3333333333333333,com
+"richiesta informazioni, mi da: licenza non riconosciuta e mi servirebbe il prima possibile",1.6666666666666667,com
+"necessito copia fattura, mi interessano i vostri prodotti per la sicurezza e da ieri non funziona",2.0,com
+"buongiorno, devo segnalare alcune problematiche, l'importo non corrisponde, errore, è da rivedere e potete verificare quando possibile?",1.3333333333333333,am
+"pagamento, mi interesserebbe una consulenza sulla sicurezza informatica, perchè abbiamo avuto diversi problemi questo mese e da qualche giorno succede questo problema",1.6666666666666667,com
+"manca la firma, la fattura non è corretta e grazie e scusate per il disturbo",1.0,am
+"richiesta di documentazione via mail, i dati di fatturazione sono errati, richiedo copia dei dati e è abbastanza urgente",1.3333333333333333,am
+"richiesta di documentazione via mail, fate anche servizi di consulenza? saremmo interessati e da ieri non funziona",1.3333333333333333,com
+"salve, succede qualcosa di strano, potete mandare un tecnico? preferirei parlarne a voce e ne ho bisogno entro oggi",2.3333333333333335,t
+"problema non ancora risolto, i dati di fatturazione sono errati, richiedo copia dei dati e non è la prima volta che succede",1.6666666666666667,t
+"manca la firma, vorrei un preventivo per i vostri servizi e il problema è serio, sono bloccati tutti i pagamenti e ho delle scadenze, fate presto",1.6666666666666667,am
+"buongiorno, sarei interessato alla vostra proposta, vorrei aggiungere più dispositivi al mio abbonamento e mi servirebbe il prima possibile",1.3333333333333333,com
+"egregio direttore , mi interessa passare al piano aziendale e ne ho bisogno entro oggi",2.0,com
+"necessito copia fattura, pagamento temporaneamente rifiutato e saluti",1.6666666666666667,am
+"account bloccato , avrei bisogno di un preventivo per la mia azienda entro oggi e attendo vostra risposta, spero che il mio messaggio sia abbastanza esaustivo",2.6666666666666665,t
+"voorei aggiornare l'abbonamento, il sistema segnala un attacco e potete verificare quando possibile?",1.6666666666666667,t
+"account bloccato , ho ricevuto due fatture uguali, è un problema serio e mi servirebbe il prima possibile",2.6666666666666665,am
+"buonasera, succede qualcosa di strano, potete mandare un tecnico? preferirei parlarne a voce e mi servirebbe il prima possibile",2.0,com
+"omissione dati, non so cosa sia successo ma si è bloccato tutto e mi servirebbe il prima possibile",2.3333333333333335,t
+"buonasera, mi interessa la proposta mandata via e-mail e dovrei concludere entro oggi il contratto, ho bisogno di parlare subito ocn un referente",2.0,com
+"scadenza, iva sbagliata e mi servirebbe il prima possibile",2.3333333333333335,com
+"scadenza, mi dice:servizio disattivato automaticamente e non è la prima volta che succede",2.3333333333333335,t
+"problema non ancora risolto, scansione troppo lenta e non è urgente ma vorrei risolvere",1.3333333333333333,t
+"necessito copia fattura, blocca programmi legittimi e non è urgente ma vorrei risolvere",2.3333333333333335,am
+"buonasera, mi interessa la proposta sul sito e è abbastanza urgente",1.3333333333333333,com
+"manca la firma, è tutto rallentato, così non riesco a lavorare e distinti saluti",1.6666666666666667,t
+"errore 500 durante il salvataggio fattura, ho ricevuto due fatture uguali, è un problema serio e distinti saluti",2.0,am
+"buongiorno, devo segnalare alcune problematiche, pagamento temporaneamente rifiutato e per favore, fate presto",2.0,t
+"qualcosa non funziona, rinnovo abbonamento non effettuato e saluti",1.3333333333333333,t
+"omissione dati, scansione troppo lenta e ne ho bisogno entro oggi",2.0,am
+"richiesta di documentazione via mail, mi da: licenza non riconosciuta e è abbastanza urgente",1.6666666666666667,t
+"pagamento, ho ricevuto due fatture uguali, è un problema serio e dovrei concludere entro oggi il contratto, ho bisogno di parlare subito ocn un referente",2.6666666666666665,am
+"errore 500 durante il salvataggio fattura, non riesco a navigare e ne potete parlare con l'ufficio tecnico informatico? buonasera",1.6666666666666667,t
+"problema non ancora risolto, i dati di fatturazione sono errati, richiedo copia dei dati e ne potete parlare con l'ufficio tecnico informatico? buonasera",1.3333333333333333,t
+"account bloccato , iva sbagliata e saluti",2.0,t
+"pagamento, rinnovo abbonamento non effettuato e dovrei concludere entro oggi il contratto, ho bisogno di parlare subito ocn un referente",2.0,am
+"problemi, fate anche servizi di consulenza? saremmo interessati e non capisco cosa sia successo",1.6666666666666667,com
+"fattura, non riesco a navigare e grazie e scusate per il disturbo",1.3333333333333333,am
+"fattura, mi da: licenza non riconosciuta e attendo vostra risposta, spero che il mio messaggio sia abbastanza esaustivo",1.6666666666666667,t
+"qualcosa non funziona, pagamento registrato ma servizio non attivo e non capisco cosa sia successo",2.0,am
+"urgente, ho ricevuto due fatture uguali, è un problema serio e distinti saluti",2.3333333333333335,am
+"buongiorno, sarei interessato alla vostra proposta, pagamento temporaneamente rifiutato e dovrei concludere entro oggi il contratto, ho bisogno di parlare subito ocn un referente",1.6666666666666667,com
+"voorei aggiornare l'abbonamento, pagamento temporaneamente rifiutato e mi servirebbe il prima possibile",1.3333333333333333,com
+"problema non ancora risolto, avrei bisogno di un preventivo per la mia azienda entro oggi e grazie e scusate per il disturbo",2.0,com
+"salve, il server non va e distinti saluti",1.6666666666666667,com
+"qualcosa non funziona, pagamento temporaneamente rifiutato e non è la prima volta che succede",1.6666666666666667,t
+"richiesta di documentazione via mail, fate anche servizi di consulenza? saremmo interessati e scrivete, per favore, direttamente all'ufficio amministrtivo contabile",1.3333333333333333,am
+"pagamento, il server non va e da ieri non funziona",2.3333333333333335,t
+"problema non ancora risolto, il sistema segnala un attacco e attendo vostra risposta, spero che il mio messaggio sia abbastanza esaustivo",2.3333333333333335,t
+"salve, potrei avere informazioni sui vostri abbonamenti? e attendo vostra risposta, spero che il mio messaggio sia abbastanza esaustivo",1.3333333333333333,com
+"qualcosa non funziona, avrei bisogno di un preventivo per la mia azienda entro oggi e da qualche giorno succede questo problema",2.0,t
+"salve, rinnovo abbonamento non effettuato e ne potete parlare con l'ufficio tecnico informatico? buonasera",1.0,am
+"salve, vorrei sapere se ci sono sconti sul rinnovo e potete verificare quando possibile?",1.0,com
+"buongiorno, devo segnalare alcune problematiche, mi da: licenza non riconosciuta e ne potete parlare con l'ufficio tecnico informatico? buonasera",1.6666666666666667,t
+"pagamento, potete farmi un'offerta per più licenze? e da qualche giorno succede questo problema",1.3333333333333333,com
+"buongiorno, devo segnalare alcune problematiche, iva sbagliata e non è la prima volta che succede",2.0,t
+"manca la firma, ho bisogno della fattura e non è la prima volta che succede",1.6666666666666667,am
+"omissione dati, potete farmi un'offerta per più licenze? e non è urgente ma vorrei risolvere",1.3333333333333333,am
+"errore 500 durante il salvataggio fattura, iva sbagliata e da ieri non funziona",2.0,t
+"necessito copia fattura, mi interessa la proposta sul sito e il problema è serio, sono bloccati tutti i pagamenti e ho delle scadenze, fate presto",2.3333333333333335,am
+"buongiorno, devo segnalare alcune problematiche, l'importo non corrisponde, errore, è da rivedere e saluti",1.3333333333333333,t
+"buongiorno, devo segnalare alcune problematiche, ho bisogno della fattura e potete verificare quando possibile?",1.6666666666666667,am
+"necessito copia fattura, mi interessano i vostri prodotti per la sicurezza e grazie e scusate per il disturbo",1.6666666666666667,am
+"problema non ancora risolto, pagamento registrato ma servizio non attivo e ne potete parlare con l'ufficio tecnico informatico? buonasera",1.6666666666666667,t
+"richiesta informazioni, cade continuamente la connessione e per favore, fate presto",2.0,t
+"pagamento, mi interessano i vostri prodotti per la sicurezza e ne ho bisogno entro oggi",2.0,am
+"fattura, pagamento temporaneamente rifiutato e non è la prima volta che succede",1.3333333333333333,am
+"buonasera, pagamento temporaneamente rifiutato e mi servirebbe il prima possibile",1.3333333333333333,com
+"fattura, avrei bisogno di un preventivo per la mia azienda entro oggi e ne potete parlare con l'ufficio tecnico informatico? buonasera",1.6666666666666667,com
+"omissione dati, avrei bisogno di un preventivo per la mia azienda entro oggi e dovrei concludere entro oggi il contratto, ho bisogno di parlare subito ocn un referente",2.6666666666666665,com
+"fattura, mi interessa passare al piano aziendale e potete verificare quando possibile?",1.3333333333333333,am
+"errore 500 durante il salvataggio fattura, mi interessa la proposta sul sito e scrivete, per favore, direttamente all'ufficio amministrtivo contabile",1.6666666666666667,com
+"problemi, è tutto rallentato, così non riesco a lavorare e attendo vostra risposta, spero che il mio messaggio sia abbastanza esaustivo",2.3333333333333335,t
+"buongiorno, sarei interessato alla vostra proposta, potrei avere informazioni sui vostri abbonamenti? e scrivete, per favore, direttamente all'ufficio amministrtivo contabile",1.3333333333333333,com
+"problema non ancora risolto, mi interessano i vostri prodotti per la sicurezza e distinti saluti",1.3333333333333333,com
+"account bloccato , potete farmi un'offerta per più licenze? e distinti saluti",1.6666666666666667,com
+"necessito copia fattura, metodo di pagamento non funziona e attendo vostra risposta, spero che il mio messaggio sia abbastanza esaustivo",2.3333333333333335,t
+"qualcosa non funziona, l'importo non corrisponde, errore, è da rivedere e scrivete, per favore, direttamente all'ufficio amministrtivo contabile",1.6666666666666667,am
+"necessito copia fattura, la fattura non è corretta e non capisco cosa sia successo",2.0,am
+"necessito copia fattura, fate anche servizi di consulenza? saremmo interessati e ne ho bisogno entro oggi",2.3333333333333335,am
+"account bloccato , metodo di pagamento non funziona e potete verificare quando possibile?",2.0,t
+"manca la firma, vorrei un preventivo per il vostro antivirus e saluti",1.0,com
+"richiesta di documentazione via mail, mi interesserebbe una consulenza sulla sicurezza informatica, perchè abbiamo avuto diversi problemi questo mese e potete verificare quando possibile?",1.3333333333333333,am
+"scadenza, mi interessa la proposta mandata via e-mail e non è la prima volta che succede",2.3333333333333335,com
+"problema non ancora risolto, metodo di pagamento non funziona e dovrei concludere entro oggi il contratto, ho bisogno di parlare subito ocn un referente",2.3333333333333335,t
+"richiesta informazioni, mi interessano i vostri prodotti per la sicurezza e è abbastanza urgente",1.3333333333333333,com
+"buongiorno, devo segnalare alcune problematiche, rinnovo abbonamento non effettuato e non è urgente ma vorrei risolvere",1.3333333333333333,am
+"buongiorno, sarei interessato alla vostra proposta, il sistema segnala un attacco e ne ho bisogno entro oggi",2.3333333333333335,t
+"salve, i dati di fatturazione sono errati, richiedo copia dei dati e il problema è serio, sono bloccati tutti i pagamenti e ho delle scadenze, fate presto",1.6666666666666667,am
+"urgente, scansione troppo lenta e saluti",1.6666666666666667,t
+"manca la firma, l'importo non corrisponde, errore, è da rivedere e per favore, fate presto",1.6666666666666667,am
+"voorei aggiornare l'abbonamento, vorrei aggiungere più dispositivi al mio abbonamento e non è urgente ma vorrei risolvere",1.0,com
+"qualcosa non funziona, il server non va e da ieri non funziona",2.3333333333333335,t
+"manca la firma, non trovo la fattura del mese scorso,è possibile richiedere una copia? e non è la prima volta che succede",1.3333333333333333,am
+"scadenza, vorrei attivare la versione di prova del vostro software e mi servirebbe il prima possibile",2.0,com
+"pagamento, i dati di fatturazione sono errati, richiedo copia dei dati e da ieri non funziona",1.6666666666666667,am
+"richiesta di documentazione via mail, non riesco a navigare e saluti",1.3333333333333333,t
+"scadenza, fate anche servizi di consulenza? saremmo interessati e distinti saluti",1.6666666666666667,com
+"richiesta di documentazione via mail, cade continuamente la connessione e scrivete, per favore, direttamente all'ufficio amministrtivo contabile",1.6666666666666667,am
+"pagamento, mi interesserebbe una consulenza sulla sicurezza informatica, perchè abbiamo avuto diversi problemi questo mese e non è la prima volta che succede",2.0,com
+"voorei aggiornare l'abbonamento, mi interesserebbe una consulenza sulla sicurezza informatica, perchè abbiamo avuto diversi problemi questo mese e grazie e scusate per il disturbo",1.3333333333333333,com
+"buongiorno, devo segnalare alcune problematiche, pagamento registrato ma servizio non attivo e dovrei concludere entro oggi il contratto, ho bisogno di parlare subito ocn un referente",2.3333333333333335,am
+"voorei aggiornare l'abbonamento, i dati di fatturazione sono errati, richiedo copia dei dati e grazie e scusate per il disturbo",1.0,am
+"richiesta di documentazione via mail, scansione troppo lenta e non capisco cosa sia successo",1.3333333333333333,t
+"buongiorno, devo segnalare alcune problematiche, pagamento registrato ma servizio non attivo e distinti saluti",1.6666666666666667,am
+"omissione dati, succede qualcosa di strano, potete mandare un tecnico? preferirei parlarne a voce e è abbastanza urgente",2.3333333333333335,t
+"qualcosa non funziona, il sistema segnala un attacco e non è urgente ma vorrei risolvere",2.0,t
+"necessito copia fattura, il sistema segnala un attacco e potete verificare quando possibile?",2.3333333333333335,am
+"problema non ancora risolto, potete farmi un'offerta per più licenze? e scrivete, per favore, direttamente all'ufficio amministrtivo contabile",1.6666666666666667,com
+"omissione dati, succede qualcosa di strano, potete mandare un tecnico? preferirei parlarne a voce e saluti",2.0,t
+"manca la firma, non so cosa sia successo ma si è bloccato tutto e potete verificare quando possibile?",1.6666666666666667,am
+"manca la firma, mi interessa passare al piano aziendale e ne ho bisogno entro oggi",2.0,am
+"buonasera, mi interessa passare al piano aziendale e il problema è serio, sono bloccati tutti i pagamenti e ho delle scadenze, fate presto",2.0,com
+"problemi, vorrei sapere se ci sono sconti sul rinnovo e non capisco cosa sia successo",1.6666666666666667,com
+"necessito copia fattura, potete farmi un'offerta per più licenze? e attendo vostra risposta, spero che il mio messaggio sia abbastanza esaustivo",2.0,com
+"pagamento, non trovo la fattura del mese scorso,è possibile richiedere una copia? e il problema è serio, sono bloccati tutti i pagamenti e ho delle scadenze, fate presto",2.0,am
+"buongiorno, devo segnalare alcune problematiche, pagamento registrato ma servizio non attivo e scrivete, per favore, direttamente all'ufficio amministrtivo contabile",2.0,am
+"voorei aggiornare l'abbonamento, ho bisogno della fattura e per favore, fate presto",2.0,am
+"omissione dati, vorrei aggiungere più dispositivi al mio abbonamento e non è la prima volta che succede",1.6666666666666667,com
+"richiesta di documentazione via mail, non riesco a navigare e attendo vostra risposta, spero che il mio messaggio sia abbastanza esaustivo",1.6666666666666667,t
+"problemi, vorrei aggiungere più dispositivi al mio abbonamento e ne ho bisogno entro oggi",2.0,com
+"problema non ancora risolto, avrei bisogno di un preventivo per la mia azienda entro oggi e da qualche giorno succede questo problema",2.0,t
+"richiesta di documentazione via mail, la fattura non è corretta e mi servirebbe il prima possibile",1.3333333333333333,am
+"errore 500 durante il salvataggio fattura, mi interessa passare al piano aziendale e distinti saluti",1.6666666666666667,com
+"buongiorno, sarei interessato alla vostra proposta, vorrei attivare la versione di prova del vostro software e distinti saluti",1.0,com
+"omissione dati, mi interessa passare al piano aziendale e grazie e scusate per il disturbo",1.6666666666666667,am
+"manca la firma, pagamento temporaneamente rifiutato e è abbastanza urgente",1.3333333333333333,am
+"voorei aggiornare l'abbonamento, ho bisogno della fattura e attendo vostra risposta, spero che il mio messaggio sia abbastanza esaustivo",1.6666666666666667,am
+"salve, vorrei sapere se ci sono sconti sul rinnovo e non è urgente ma vorrei risolvere",1.0,com
+"richiesta informazioni, scansione troppo lenta e mi servirebbe il prima possibile",1.3333333333333333,com
+"problemi, i dati di fatturazione sono errati, richiedo copia dei dati e potete verificare quando possibile?",1.3333333333333333,am
+"problemi, il sistema segnala un attacco e non è urgente ma vorrei risolvere",2.0,t
+"qualcosa non funziona, mi interessa la proposta mandata via e-mail e da ieri non funziona",2.0,t
+"buonasera, ho ricevuto due fatture uguali, è un problema serio e saluti",1.6666666666666667,am
+"errore 500 durante il salvataggio fattura, potrei avere informazioni sui vostri abbonamenti? e non è la prima volta che succede",1.6666666666666667,t
+"urgente, blocca programmi legittimi e non è la prima volta che succede",2.6666666666666665,t
+"account bloccato , mi da: licenza non riconosciuta e ne ho bisogno entro oggi",2.6666666666666665,t
+"account bloccato , mi interessa passare al piano aziendale e per favore, fate presto",2.6666666666666665,t
+"buongiorno, sarei interessato alla vostra proposta, scansione troppo lenta e non è urgente ma vorrei risolvere",1.0,t
+"fattura, rinnovo abbonamento non effettuato e da ieri non funziona",1.3333333333333333,am
+"buonasera, mi interessa la proposta sul sito e ne potete parlare con l'ufficio tecnico informatico? buonasera",1.0,com
+"pagamento, avrei bisogno di un preventivo per la mia azienda entro oggi e ne potete parlare con l'ufficio tecnico informatico? buonasera",2.0,com
+"problema non ancora risolto, cade continuamente la connessione e distinti saluti",1.6666666666666667,t
+"problemi, potete farmi un'offerta per più licenze? e il problema è serio, sono bloccati tutti i pagamenti e ho delle scadenze, fate presto",2.0,com
+"manca la firma, la fattura non è corretta e dovrei concludere entro oggi il contratto, ho bisogno di parlare subito ocn un referente",1.6666666666666667,am
+"richiesta informazioni, pagamento registrato ma servizio non attivo e attendo vostra risposta, spero che il mio messaggio sia abbastanza esaustivo",1.6666666666666667,am
+"voorei aggiornare l'abbonamento, vorrei attivare la versione di prova del vostro software e scrivete, per favore, direttamente all'ufficio amministrtivo contabile",1.3333333333333333,com
+"buonasera, pagamento registrato ma servizio non attivo e distinti saluti",1.3333333333333333,com
+"buongiorno, devo segnalare alcune problematiche, mi dice:servizio disattivato automaticamente e grazie e scusate per il disturbo",1.6666666666666667,t
+"richiesta di documentazione via mail, i dati di fatturazione sono errati, richiedo copia dei dati e saluti",1.0,am
+"buonasera, mi interessa passare al piano aziendale e distinti saluti",1.3333333333333333,com
+"problemi, vorrei un preventivo per i vostri servizi e distinti saluti",1.3333333333333333,com
+"egregio direttore , vorrei un preventivo per i vostri servizi e potete verificare quando possibile?",1.0,com
+"ritardo pagamento, pagamento temporaneamente rifiutato e distinti saluti",1.3333333333333333,am
+"errore 500 durante il salvataggio fattura, pagamento registrato ma servizio non attivo e attendo vostra risposta, spero che il mio messaggio sia abbastanza esaustivo",2.0,t
+"problemi, è tutto rallentato, così non riesco a lavorare e potete verificare quando possibile?",2.0,t
+"problema non ancora risolto, i dati di fatturazione sono errati, richiedo copia dei dati e scrivete, per favore, direttamente all'ufficio amministrtivo contabile",1.6666666666666667,am
+"voorei aggiornare l'abbonamento, fate anche servizi di consulenza? saremmo interessati e non è urgente ma vorrei risolvere",1.0,com
+"voorei aggiornare l'abbonamento, vorrei un preventivo per i vostri servizi e saluti",1.0,com
+"problemi, mi dice:servizio disattivato automaticamente e non capisco cosa sia successo",2.0,t
+"buongiorno, devo segnalare alcune problematiche, vorrei aggiungere più dispositivi al mio abbonamento e non è urgente ma vorrei risolvere",1.3333333333333333,com
+"account bloccato , potrei avere informazioni sui vostri abbonamenti? e il problema è serio, sono bloccati tutti i pagamenti e ho delle scadenze, fate presto",2.3333333333333335,com
+"pagamento, è tutto rallentato, così non riesco a lavorare e ne potete parlare con l'ufficio tecnico informatico? buonasera",2.0,t
+"manca la firma, fate anche servizi di consulenza? saremmo interessati e distinti saluti",1.0,com
+"ritardo pagamento, vorrei attivare la versione di prova del vostro software e grazie e scusate per il disturbo",1.3333333333333333,am
+"account bloccato , pagamento temporaneamente rifiutato e non è urgente ma vorrei risolvere",1.6666666666666667,am
+"fattura, l'importo non corrisponde, errore, è da rivedere e distinti saluti",1.0,am
+"fattura, succede qualcosa di strano, potete mandare un tecnico? preferirei parlarne a voce e non è la prima volta che succede",2.0,t
+"buongiorno, sarei interessato alla vostra proposta, ho ricevuto due fatture uguali, è un problema serio e il problema è serio, sono bloccati tutti i pagamenti e ho delle scadenze, fate presto",2.3333333333333335,am
+"errore 500 durante il salvataggio fattura, è tutto rallentato, così non riesco a lavorare e non capisco cosa sia successo",2.3333333333333335,t
+"fattura, l'importo non corrisponde, errore, è da rivedere e non capisco cosa sia successo",1.3333333333333333,am
+"buongiorno, devo segnalare alcune problematiche, potrei avere informazioni sui vostri abbonamenti? e non è la prima volta che succede",1.6666666666666667,t
+"account bloccato , il server non va e attendo vostra risposta, spero che il mio messaggio sia abbastanza esaustivo",2.6666666666666665,t
+"qualcosa non funziona, pagamento registrato ma servizio non attivo e mi servirebbe il prima possibile",2.0,am
+"salve, fate anche servizi di consulenza? saremmo interessati e non capisco cosa sia successo",1.3333333333333333,com
+"qualcosa non funziona, vorrei un preventivo per i vostri servizi e da ieri non funziona",1.6666666666666667,t
+"problemi, metodo di pagamento non funziona e il problema è serio, sono bloccati tutti i pagamenti e ho delle scadenze, fate presto",2.3333333333333335,t
+"voorei aggiornare l'abbonamento, mi interesserebbe una consulenza sulla sicurezza informatica, perchè abbiamo avuto diversi problemi questo mese e distinti saluti",1.3333333333333333,com
+"egregio direttore , non so cosa sia successo ma si è bloccato tutto e grazie e scusate per il disturbo",1.6666666666666667,t
+"voorei aggiornare l'abbonamento, blocca programmi legittimi e è abbastanza urgente",2.0,t
+"necessito copia fattura, vorrei un preventivo per i vostri servizi e è abbastanza urgente",2.0,com
+"buonasera, non so cosa sia successo ma si è bloccato tutto e da qualche giorno succede questo problema",1.6666666666666667,t
+"qualcosa non funziona, rinnovo abbonamento non effettuato e è abbastanza urgente",1.6666666666666667,t
+"buongiorno, devo segnalare alcune problematiche, blocca programmi legittimi e attendo vostra risposta, spero che il mio messaggio sia abbastanza esaustivo",2.3333333333333335,t
+"manca la firma, non trovo la fattura del mese scorso,è possibile richiedere una copia? e dovrei concludere entro oggi il contratto, ho bisogno di parlare subito ocn un referente",1.6666666666666667,am
+"necessito copia fattura, mi interesserebbe una consulenza sulla sicurezza informatica, perchè abbiamo avuto diversi problemi questo mese e saluti",2.0,com
+"account bloccato , avrei bisogno di un preventivo per la mia azienda entro oggi e non capisco cosa sia successo",2.6666666666666665,com
+"buonasera, non so cosa sia successo ma si è bloccato tutto e da ieri non funziona",2.0,t
+"buongiorno, sarei interessato alla vostra proposta, ho ricevuto due fatture uguali, è un problema serio e grazie e scusate per il disturbo",1.6666666666666667,am
+"problema non ancora risolto, iva sbagliata e non è urgente ma vorrei risolvere",1.6666666666666667,am
+"egregio direttore , fate anche servizi di consulenza? saremmo interessati e è abbastanza urgente",1.3333333333333333,com
+"egregio direttore , il server non va e scrivete, per favore, direttamente all'ufficio amministrtivo contabile",2.0,t
+"richiesta di documentazione via mail, mi interessa la proposta mandata via e-mail e non capisco cosa sia successo",1.6666666666666667,com
+"salve, non trovo la fattura del mese scorso,è possibile richiedere una copia? e non capisco cosa sia successo",1.3333333333333333,com
+"account bloccato , vorrei attivare la versione di prova del vostro software e è abbastanza urgente",2.0,t
+"buongiorno, devo segnalare alcune problematiche, pagamento temporaneamente rifiutato e potete verificare quando possibile?",1.3333333333333333,am
+"manca la firma, blocca programmi legittimi e attendo vostra risposta, spero che il mio messaggio sia abbastanza esaustivo",2.0,t
+"buongiorno, devo segnalare alcune problematiche, il sistema segnala un attacco e grazie e scusate per il disturbo",2.0,t
+"qualcosa non funziona, scansione troppo lenta e mi servirebbe il prima possibile",1.6666666666666667,t
+"egregio direttore , rinnovo abbonamento non effettuato e non capisco cosa sia successo",1.3333333333333333,com
+"richiesta di documentazione via mail, blocca programmi legittimi e saluti",1.6666666666666667,t
+"account bloccato , vorrei aggiungere più dispositivi al mio abbonamento e grazie e scusate per il disturbo",1.6666666666666667,com
+"scadenza, succede qualcosa di strano, potete mandare un tecnico? preferirei parlarne a voce e il problema è serio, sono bloccati tutti i pagamenti e ho delle scadenze, fate presto",3.0,t
+"richiesta di documentazione via mail, mi dice:servizio disattivato automaticamente e mi servirebbe il prima possibile",1.6666666666666667,t
+"manca la firma, vorrei un preventivo per il vostro antivirus e grazie e scusate per il disturbo",1.0,am
+"problemi, mi dice:servizio disattivato automaticamente e non è urgente ma vorrei risolvere",1.6666666666666667,t
+"buonasera, ho bisogno della fattura e grazie e scusate per il disturbo",1.3333333333333333,am
+"buonasera, mi interessa la proposta sul sito e non è la prima volta che succede",1.3333333333333333,com
+"voorei aggiornare l'abbonamento, è tutto rallentato, così non riesco a lavorare e saluti",1.6666666666666667,t
+"errore 500 durante il salvataggio fattura, la fattura non è corretta e scrivete, per favore, direttamente all'ufficio amministrtivo contabile",1.6666666666666667,am
+"richiesta informazioni, vorrei un preventivo per i vostri servizi e è abbastanza urgente",1.3333333333333333,com
+"voorei aggiornare l'abbonamento, vorrei sapere se ci sono sconti sul rinnovo e scrivete, per favore, direttamente all'ufficio amministrtivo contabile",1.3333333333333333,com
+"omissione dati, vorrei un preventivo per il vostro antivirus e da ieri non funziona",1.6666666666666667,com
+"egregio direttore , mi interessano i vostri prodotti per la sicurezza e scrivete, per favore, direttamente all'ufficio amministrtivo contabile",1.3333333333333333,com
+"voorei aggiornare l'abbonamento, metodo di pagamento non funziona e per favore, fate presto",2.0,t
+"pagamento, mi interessa la proposta sul sito e saluti",1.3333333333333333,com
+"problema non ancora risolto, vorrei un preventivo per il vostro antivirus e grazie e scusate per il disturbo",1.3333333333333333,com
+"omissione dati, blocca programmi legittimi e per favore, fate presto",2.6666666666666665,t
+"scadenza, il server non va e attendo vostra risposta, spero che il mio messaggio sia abbastanza esaustivo",2.6666666666666665,t
+"richiesta di documentazione via mail, potete farmi un'offerta per più licenze? e mi servirebbe il prima possibile",1.3333333333333333,com
+"buongiorno, sarei interessato alla vostra proposta, è tutto rallentato, così non riesco a lavorare e ne potete parlare con l'ufficio tecnico informatico? buonasera",1.6666666666666667,t
+"urgente, vorrei un preventivo per i vostri servizi e saluti",1.6666666666666667,t
+"salve, ho ricevuto due fatture uguali, è un problema serio e grazie e scusate per il disturbo",1.6666666666666667,am
+"pagamento, non riesco a navigare e non capisco cosa sia successo",2.0,t
+"richiesta di documentazione via mail, vorrei un preventivo per i vostri servizi e da ieri non funziona",1.3333333333333333,com
+"problemi, i dati di fatturazione sono errati, richiedo copia dei dati e non è la prima volta che succede",1.6666666666666667,t
+"account bloccato , fate anche servizi di consulenza? saremmo interessati e ne ho bisogno entro oggi",2.3333333333333335,com
+"pagamento, potete farmi un'offerta per più licenze? e è abbastanza urgente",1.6666666666666667,com
+"buongiorno, devo segnalare alcune problematiche, blocca programmi legittimi e saluti",2.0,t
+"fattura, il sistema segnala un attacco e il problema è serio, sono bloccati tutti i pagamenti e ho delle scadenze, fate presto",2.3333333333333335,am
+"account bloccato , cade continuamente la connessione e grazie e scusate per il disturbo",2.0,t
+"manca la firma, mi interessa la proposta mandata via e-mail e il problema è serio, sono bloccati tutti i pagamenti e ho delle scadenze, fate presto",2.0,am
+"buongiorno, devo segnalare alcune problematiche, vorrei attivare la versione di prova del vostro software e attendo vostra risposta, spero che il mio messaggio sia abbastanza esaustivo",1.6666666666666667,t
+"qualcosa non funziona, mi interessa passare al piano aziendale e potete verificare quando possibile?",1.6666666666666667,com
+"urgente, cade continuamente la connessione e da qualche giorno succede questo problema",2.0,t
+"problema non ancora risolto, pagamento registrato ma servizio non attivo e scrivete, per favore, direttamente all'ufficio amministrtivo contabile",2.0,am
+"omissione dati, cade continuamente la connessione e grazie e scusate per il disturbo",1.6666666666666667,am
+"problemi, metodo di pagamento non funziona e non capisco cosa sia successo",2.0,t
+"buonasera, vorrei un preventivo per i vostri servizi e da qualche giorno succede questo problema",1.0,com
+"richiesta di documentazione via mail, succede qualcosa di strano, potete mandare un tecnico? preferirei parlarne a voce e il problema è serio, sono bloccati tutti i pagamenti e ho delle scadenze, fate presto",2.3333333333333335,am
+"ritardo pagamento, mi interessano i vostri prodotti per la sicurezza e attendo vostra risposta, spero che il mio messaggio sia abbastanza esaustivo",1.6666666666666667,com
+"pagamento, mi interessa passare al piano aziendale e saluti",1.6666666666666667,com
+"omissione dati, l'importo non corrisponde, errore, è da rivedere e non è urgente ma vorrei risolvere",1.3333333333333333,am
+"buonasera, mi interessa passare al piano aziendale e non è urgente ma vorrei risolvere",1.3333333333333333,com
+"manca la firma, mi interessa la proposta sul sito e distinti saluti",1.0,com
+"voorei aggiornare l'abbonamento, mi interessa passare al piano aziendale e per favore, fate presto",2.0,com
+"richiesta informazioni, il sistema segnala un attacco e il problema è serio, sono bloccati tutti i pagamenti e ho delle scadenze, fate presto",2.3333333333333335,t
+"salve, non riesco a navigare e dovrei concludere entro oggi il contratto, ho bisogno di parlare subito ocn un referente",2.0,com
+"buonasera, mi interessano i vostri prodotti per la sicurezza e da ieri non funziona",1.3333333333333333,com
+"richiesta di documentazione via mail, mi da: licenza non riconosciuta e dovrei concludere entro oggi il contratto, ho bisogno di parlare subito ocn un referente",2.0,t
+"richiesta di documentazione via mail, il server non va e da qualche giorno succede questo problema",1.6666666666666667,t
+"manca la firma, il sistema segnala un attacco e è abbastanza urgente",2.0,t
+"voorei aggiornare l'abbonamento, pagamento temporaneamente rifiutato e distinti saluti",1.0,com
+"urgente, vorrei aggiungere più dispositivi al mio abbonamento e è abbastanza urgente",2.0,t
+"omissione dati, succede qualcosa di strano, potete mandare un tecnico? preferirei parlarne a voce e per favore, fate presto",2.6666666666666665,t
+"omissione dati, vorrei un preventivo per i vostri servizi e attendo vostra risposta, spero che il mio messaggio sia abbastanza esaustivo",1.6666666666666667,com
+"salve, scansione troppo lenta e non è urgente ma vorrei risolvere",1.0,t
+"richiesta informazioni, metodo di pagamento non funziona e non è urgente ma vorrei risolvere",1.3333333333333333,t
+"problema non ancora risolto, avrei bisogno di un preventivo per la mia azienda entro oggi e da ieri non funziona",2.3333333333333335,t
+"richiesta informazioni, mi da: licenza non riconosciuta e saluti",1.3333333333333333,t
+"egregio direttore , rinnovo abbonamento non effettuato e ne ho bisogno entro oggi",1.6666666666666667,am
+"salve, vorrei un preventivo per il vostro antivirus e mi servirebbe il prima possibile",1.3333333333333333,com
+"account bloccato , vorrei sapere se ci sono sconti sul rinnovo e ne potete parlare con l'ufficio tecnico informatico? buonasera",1.6666666666666667,t
+"manca la firma, il sistema segnala un attacco e non è urgente ma vorrei risolvere",1.6666666666666667,am
+"scadenza, potete farmi un'offerta per più licenze? e non è la prima volta che succede",2.0,com
+"egregio direttore , la fattura non è corretta e è abbastanza urgente",1.3333333333333333,am
+"urgente, mi interessa passare al piano aziendale e non è urgente ma vorrei risolvere",2.0,com
+"voorei aggiornare l'abbonamento, il sistema segnala un attacco e non è urgente ma vorrei risolvere",1.6666666666666667,t
+"richiesta di documentazione via mail, pagamento temporaneamente rifiutato e saluti",1.0,am
+"errore 500 durante il salvataggio fattura, il server non va e saluti",2.0,t
+"account bloccato , succede qualcosa di strano, potete mandare un tecnico? preferirei parlarne a voce e non è la prima volta che succede",2.6666666666666665,t
+"problema non ancora risolto, mi interesserebbe una consulenza sulla sicurezza informatica, perchè abbiamo avuto diversi problemi questo mese e ne potete parlare con l'ufficio tecnico informatico? buonasera",1.6666666666666667,t
+"buonasera, rinnovo abbonamento non effettuato e scrivete, per favore, direttamente all'ufficio amministrtivo contabile",1.3333333333333333,am
+"errore 500 durante il salvataggio fattura, vorrei attivare la versione di prova del vostro software e non capisco cosa sia successo",1.6666666666666667,com
+"buongiorno, sarei interessato alla vostra proposta, mi interessa passare al piano aziendale e il problema è serio, sono bloccati tutti i pagamenti e ho delle scadenze, fate presto",2.0,com
+"fattura, i dati di fatturazione sono errati, richiedo copia dei dati e per favore, fate presto",1.6666666666666667,am
+"buonasera, vorrei sapere se ci sono sconti sul rinnovo e non capisco cosa sia successo",1.3333333333333333,com
+"account bloccato , ho bisogno della fattura e per favore, fate presto",2.6666666666666665,t
+"errore 500 durante il salvataggio fattura, il server non va e mi servirebbe il prima possibile",2.3333333333333335,t
+"urgente, vorrei un preventivo per i vostri servizi e non capisco cosa sia successo",2.0,com
+"buongiorno, devo segnalare alcune problematiche, vorrei sapere se ci sono sconti sul rinnovo e non è urgente ma vorrei risolvere",1.3333333333333333,com
+"richiesta informazioni, l'importo non corrisponde, errore, è da rivedere e grazie e scusate per il disturbo",1.0,am
+"qualcosa non funziona, mi da: licenza non riconosciuta e mi servirebbe il prima possibile",2.0,t
+"account bloccato , mi interesserebbe una consulenza sulla sicurezza informatica, perchè abbiamo avuto diversi problemi questo mese e mi servirebbe il prima possibile",2.3333333333333335,com
+"buonasera, potrei avere informazioni sui vostri abbonamenti? e da qualche giorno succede questo problema",1.0,com
+"problema non ancora risolto, metodo di pagamento non funziona e distinti saluti",1.6666666666666667,t
+"manca la firma, la fattura non è corretta e potete verificare quando possibile?",1.0,am
+"qualcosa non funziona, succede qualcosa di strano, potete mandare un tecnico? preferirei parlarne a voce e ne potete parlare con l'ufficio tecnico informatico? buonasera",2.0,t
+"scadenza, cade continuamente la connessione e grazie e scusate per il disturbo",2.0,t
+"egregio direttore , pagamento temporaneamente rifiutato e il problema è serio, sono bloccati tutti i pagamenti e ho delle scadenze, fate presto",1.6666666666666667,am
+"account bloccato , mi interessano i vostri prodotti per la sicurezza e da ieri non funziona",2.0,t
+"richiesta di documentazione via mail, scansione troppo lenta e da qualche giorno succede questo problema",1.0,t
+"buongiorno, devo segnalare alcune problematiche, vorrei aggiungere più dispositivi al mio abbonamento e attendo vostra risposta, spero che il mio messaggio sia abbastanza esaustivo",1.6666666666666667,t
+"ritardo pagamento, mi dice:servizio disattivato automaticamente e per favore, fate presto",2.3333333333333335,t
+"problemi, pagamento temporaneamente rifiutato e attendo vostra risposta, spero che il mio messaggio sia abbastanza esaustivo",1.6666666666666667,t
+"fattura, vorrei attivare la versione di prova del vostro software e ne potete parlare con l'ufficio tecnico informatico? buonasera",1.0,com
+"errore 500 durante il salvataggio fattura, mi interessa passare al piano aziendale e ne potete parlare con l'ufficio tecnico informatico? buonasera",1.6666666666666667,t
+"fattura, non trovo la fattura del mese scorso,è possibile richiedere una copia? e il problema è serio, sono bloccati tutti i pagamenti e ho delle scadenze, fate presto",1.6666666666666667,am
+"problemi, fate anche servizi di consulenza? saremmo interessati e distinti saluti",1.3333333333333333,com
+"urgente, non trovo la fattura del mese scorso,è possibile richiedere una copia? e è abbastanza urgente",2.0,t
+"richiesta informazioni, vorrei attivare la versione di prova del vostro software e non capisco cosa sia successo",1.3333333333333333,com
+"richiesta informazioni, potete farmi un'offerta per più licenze? e da ieri non funziona",1.3333333333333333,com
+"qualcosa non funziona, mi interessa la proposta sul sito e mi servirebbe il prima possibile",1.6666666666666667,com
+"account bloccato , vorrei un preventivo per i vostri servizi e da ieri non funziona",2.0,t
+"fattura, i dati di fatturazione sono errati, richiedo copia dei dati e attendo vostra risposta, spero che il mio messaggio sia abbastanza esaustivo",1.3333333333333333,am
+"qualcosa non funziona, mi interessa passare al piano aziendale e saluti",1.6666666666666667,t
+"ritardo pagamento, succede qualcosa di strano, potete mandare un tecnico? preferirei parlarne a voce e scrivete, per favore, direttamente all'ufficio amministrtivo contabile",2.3333333333333335,am
+"buonasera, il sistema segnala un attacco e scrivete, per favore, direttamente all'ufficio amministrtivo contabile",2.0,t
+"richiesta informazioni, mi da: licenza non riconosciuta e il problema è serio, sono bloccati tutti i pagamenti e ho delle scadenze, fate presto",2.0,t
+"urgente, potete farmi un'offerta per più licenze? e grazie e scusate per il disturbo",1.6666666666666667,com
+"salve, potrei avere informazioni sui vostri abbonamenti? e potete verificare quando possibile?",1.0,com
+"richiesta di documentazione via mail, mi interesserebbe una consulenza sulla sicurezza informatica, perchè abbiamo avuto diversi problemi questo mese e non è urgente ma vorrei risolvere",1.3333333333333333,am
+"ritardo pagamento, mi da: licenza non riconosciuta e ne potete parlare con l'ufficio tecnico informatico? buonasera",1.6666666666666667,t
+"pagamento, vorrei sapere se ci sono sconti sul rinnovo e mi servirebbe il prima possibile",1.6666666666666667,com
+"necessito copia fattura, pagamento registrato ma servizio non attivo e potete verificare quando possibile?",2.0,am
+"fattura, vorrei attivare la versione di prova del vostro software e è abbastanza urgente",1.3333333333333333,com
+"buongiorno, sarei interessato alla vostra proposta, ho bisogno della fattura e mi servirebbe il prima possibile",1.6666666666666667,com
+"omissione dati, i dati di fatturazione sono errati, richiedo copia dei dati e da qualche giorno succede questo problema",1.3333333333333333,am
+"buonasera, ho ricevuto due fatture uguali, è un problema serio e è abbastanza urgente",2.0,am
+"pagamento, ho ricevuto due fatture uguali, è un problema serio e potete verificare quando possibile?",2.0,am
+"buongiorno, devo segnalare alcune problematiche, mi interessano i vostri prodotti per la sicurezza e da qualche giorno succede questo problema",1.3333333333333333,t
+"urgente, il server non va e grazie e scusate per il disturbo",2.3333333333333335,t
+"qualcosa non funziona, non riesco a navigare e attendo vostra risposta, spero che il mio messaggio sia abbastanza esaustivo",2.0,t
+"errore 500 durante il salvataggio fattura, la fattura non è corretta e da ieri non funziona",1.6666666666666667,t
+"problemi, non riesco a navigare e ne ho bisogno entro oggi",2.3333333333333335,t
+"ritardo pagamento, i dati di fatturazione sono errati, richiedo copia dei dati e distinti saluti",1.3333333333333333,am
+"problemi, la fattura non è corretta e grazie e scusate per il disturbo",1.3333333333333333,am
+"salve, non riesco a navigare e scrivete, per favore, direttamente all'ufficio amministrtivo contabile",1.6666666666666667,t
+"scadenza, blocca programmi legittimi e è abbastanza urgente",2.6666666666666665,t
+"voorei aggiornare l'abbonamento, mi interesserebbe una consulenza sulla sicurezza informatica, perchè abbiamo avuto diversi problemi questo mese e ne potete parlare con l'ufficio tecnico informatico? buonasera",1.3333333333333333,com
+"scadenza, mi da: licenza non riconosciuta e saluti",2.0,t
+"scadenza, non trovo la fattura del mese scorso,è possibile richiedere una copia? e mi servirebbe il prima possibile",2.0,com
+"scadenza, rinnovo abbonamento non effettuato e saluti",1.6666666666666667,am
+"richiesta informazioni, ho bisogno della fattura e mi servirebbe il prima possibile",1.6666666666666667,com
+"voorei aggiornare l'abbonamento, vorrei aggiungere più dispositivi al mio abbonamento e scrivete, per favore, direttamente all'ufficio amministrtivo contabile",1.3333333333333333,com
+"fattura, vorrei un preventivo per i vostri servizi e saluti",1.0,com
+"problema non ancora risolto, mi dice:servizio disattivato automaticamente e distinti saluti",1.6666666666666667,t
+"urgente, il sistema segnala un attacco e è abbastanza urgente",2.6666666666666665,t
+"qualcosa non funziona, pagamento registrato ma servizio non attivo e attendo vostra risposta, spero che il mio messaggio sia abbastanza esaustivo",2.0,t
+"omissione dati, mi interessa passare al piano aziendale e dovrei concludere entro oggi il contratto, ho bisogno di parlare subito ocn un referente",2.3333333333333335,com
+"account bloccato , vorrei attivare la versione di prova del vostro software e dovrei concludere entro oggi il contratto, ho bisogno di parlare subito ocn un referente",2.3333333333333335,com
+"urgente, avrei bisogno di un preventivo per la mia azienda entro oggi e da ieri non funziona",2.6666666666666665,t
+"fattura, fate anche servizi di consulenza? saremmo interessati e potete verificare quando possibile?",1.0,am
+"manca la firma, mi interesserebbe una consulenza sulla sicurezza informatica, perchè abbiamo avuto diversi problemi questo mese e non è urgente ma vorrei risolvere",1.3333333333333333,am
+"manca la firma, mi interessano i vostri prodotti per la sicurezza e saluti",1.0,com
+"necessito copia fattura, potete farmi un'offerta per più licenze? e da ieri non funziona",2.0,com
+"omissione dati, avrei bisogno di un preventivo per la mia azienda entro oggi e distinti saluti",2.0,com
+"errore 500 durante il salvataggio fattura, potrei avere informazioni sui vostri abbonamenti? e da qualche giorno succede questo problema",1.3333333333333333,t
+"voorei aggiornare l'abbonamento, scansione troppo lenta e è abbastanza urgente",1.3333333333333333,t
+"problema non ancora risolto, mi dice:servizio disattivato automaticamente e scrivete, per favore, direttamente all'ufficio amministrtivo contabile",2.0,t
+"fattura, potrei avere informazioni sui vostri abbonamenti? e da qualche giorno succede questo problema",1.0,com
+"pagamento, non so cosa sia successo ma si è bloccato tutto e attendo vostra risposta, spero che il mio messaggio sia abbastanza esaustivo",2.3333333333333335,t
+"pagamento, mi interessano i vostri prodotti per la sicurezza e da ieri non funziona",1.6666666666666667,com
+"salve, metodo di pagamento non funziona e non capisco cosa sia successo",1.6666666666666667,com
+"ritardo pagamento, mi da: licenza non riconosciuta e dovrei concludere entro oggi il contratto, ho bisogno di parlare subito ocn un referente",2.3333333333333335,t
+"buongiorno, sarei interessato alla vostra proposta, il sistema segnala un attacco e il problema è serio, sono bloccati tutti i pagamenti e ho delle scadenze, fate presto",2.3333333333333335,t
+"pagamento, potrei avere informazioni sui vostri abbonamenti? e da ieri non funziona",1.6666666666666667,com
+"errore 500 durante il salvataggio fattura, non trovo la fattura del mese scorso,è possibile richiedere una copia? e scrivete, per favore, direttamente all'ufficio amministrtivo contabile",1.6666666666666667,am
+"pagamento, fate anche servizi di consulenza? saremmo interessati e ne ho bisogno entro oggi",2.0,am
+"urgente, pagamento registrato ma servizio non attivo e ne ho bisogno entro oggi",2.6666666666666665,am
+"egregio direttore , pagamento registrato ma servizio non attivo e non capisco cosa sia successo",1.6666666666666667,com
+"omissione dati, vorrei sapere se ci sono sconti sul rinnovo e ne ho bisogno entro oggi",2.0,am
+"egregio direttore , il sistema segnala un attacco e per favore, fate presto",2.3333333333333335,t
+"problema non ancora risolto, il sistema segnala un attacco e ne ho bisogno entro oggi",2.6666666666666665,t
+"problema non ancora risolto, è tutto rallentato, così non riesco a lavorare e potete verificare quando possibile?",2.0,t
+"necessito copia fattura, potete farmi un'offerta per più licenze? e saluti",1.6666666666666667,com
+"omissione dati, iva sbagliata e ne potete parlare con l'ufficio tecnico informatico? buonasera",1.6666666666666667,am
+"account bloccato , vorrei un preventivo per il vostro antivirus e è abbastanza urgente",2.0,t
+"salve, il sistema segnala un attacco e non è la prima volta che succede",2.0,t
+"urgente, non so cosa sia successo ma si è bloccato tutto e è abbastanza urgente",2.6666666666666665,t
+"errore 500 durante il salvataggio fattura, mi interesserebbe una consulenza sulla sicurezza informatica, perchè abbiamo avuto diversi problemi questo mese e scrivete, per favore, direttamente all'ufficio amministrtivo contabile",2.0,com
+"voorei aggiornare l'abbonamento, mi interesserebbe una consulenza sulla sicurezza informatica, perchè abbiamo avuto diversi problemi questo mese e scrivete, per favore, direttamente all'ufficio amministrtivo contabile",1.6666666666666667,com
+"errore 500 durante il salvataggio fattura, ho ricevuto due fatture uguali, è un problema serio e dovrei concludere entro oggi il contratto, ho bisogno di parlare subito ocn un referente",2.6666666666666665,am
+"fattura, vorrei sapere se ci sono sconti sul rinnovo e scrivete, per favore, direttamente all'ufficio amministrtivo contabile",1.3333333333333333,am
+"fattura, metodo di pagamento non funziona e il problema è serio, sono bloccati tutti i pagamenti e ho delle scadenze, fate presto",2.0,am
+"scadenza, rinnovo abbonamento non effettuato e mi servirebbe il prima possibile",2.0,com
+"buongiorno, devo segnalare alcune problematiche, vorrei aggiungere più dispositivi al mio abbonamento e mi servirebbe il prima possibile",1.6666666666666667,com
+"problemi, ho ricevuto due fatture uguali, è un problema serio e non capisco cosa sia successo",2.3333333333333335,am
+"buongiorno, sarei interessato alla vostra proposta, non riesco a navigare e grazie e scusate per il disturbo",1.3333333333333333,t
+"account bloccato , vorrei un preventivo per il vostro antivirus e da ieri non funziona",2.0,t
+"problemi, vorrei un preventivo per i vostri servizi e scrivete, per favore, direttamente all'ufficio amministrtivo contabile",1.6666666666666667,com
+"egregio direttore , non riesco a navigare e per favore, fate presto",2.0,t
+"pagamento, non trovo la fattura del mese scorso,è possibile richiedere una copia? e dovrei concludere entro oggi il contratto, ho bisogno di parlare subito ocn un referente",2.0,am
+"pagamento, vorrei sapere se ci sono sconti sul rinnovo e è abbastanza urgente",1.6666666666666667,com
+"necessito copia fattura, mi interessa la proposta sul sito e scrivete, per favore, direttamente all'ufficio amministrtivo contabile",2.0,am
+"problemi, vorrei attivare la versione di prova del vostro software e è abbastanza urgente",1.6666666666666667,t
+"omissione dati, avrei bisogno di un preventivo per la mia azienda entro oggi e per favore, fate presto",2.6666666666666665,com
+"richiesta informazioni, potete farmi un'offerta per più licenze? e non capisco cosa sia successo",1.3333333333333333,com
+"fattura, vorrei aggiungere più dispositivi al mio abbonamento e ne ho bisogno entro oggi",1.6666666666666667,am
+"omissione dati, iva sbagliata e saluti",1.6666666666666667,am
+"ritardo pagamento, mi dice:servizio disattivato automaticamente e scrivete, per favore, direttamente all'ufficio amministrtivo contabile",2.0,am
+"fattura, i dati di fatturazione sono errati, richiedo copia dei dati e scrivete, per favore, direttamente all'ufficio amministrtivo contabile",1.3333333333333333,am
+"buonasera, vorrei aggiungere più dispositivi al mio abbonamento e dovrei concludere entro oggi il contratto, ho bisogno di parlare subito ocn un referente",1.6666666666666667,com
+"problema non ancora risolto, vorrei aggiungere più dispositivi al mio abbonamento e non capisco cosa sia successo",1.6666666666666667,com
+"omissione dati, non trovo la fattura del mese scorso,è possibile richiedere una copia? e distinti saluti",1.3333333333333333,am
+"egregio direttore , scansione troppo lenta e dovrei concludere entro oggi il contratto, ho bisogno di parlare subito ocn un referente",1.6666666666666667,com
+"richiesta informazioni, blocca programmi legittimi e dovrei concludere entro oggi il contratto, ho bisogno di parlare subito ocn un referente",2.3333333333333335,com
+"scadenza, l'importo non corrisponde, errore, è da rivedere e ne potete parlare con l'ufficio tecnico informatico? buonasera",1.6666666666666667,am
+"ritardo pagamento, il sistema segnala un attacco e non è urgente ma vorrei risolvere",2.0,am
+"fattura, il sistema segnala un attacco e grazie e scusate per il disturbo",1.6666666666666667,am
+"buongiorno, sarei interessato alla vostra proposta, la fattura non è corretta e da qualche giorno succede questo problema",1.0,am
+"richiesta informazioni, scansione troppo lenta e non è la prima volta che succede",1.3333333333333333,t
+"richiesta informazioni, vorrei un preventivo per i vostri servizi e saluti",1.0,com
+"buonasera, mi interesserebbe una consulenza sulla sicurezza informatica, perchè abbiamo avuto diversi problemi questo mese e distinti saluti",1.3333333333333333,com
+"richiesta informazioni, vorrei un preventivo per il vostro antivirus e da qualche giorno succede questo problema",1.0,com
+"richiesta di documentazione via mail, scansione troppo lenta e il problema è serio, sono bloccati tutti i pagamenti e ho delle scadenze, fate presto",1.6666666666666667,am
+"richiesta di documentazione via mail, rinnovo abbonamento non effettuato e grazie e scusate per il disturbo",1.0,am
+"buonasera, non so cosa sia successo ma si è bloccato tutto e ne potete parlare con l'ufficio tecnico informatico? buonasera",1.6666666666666667,t
+"scadenza, scansione troppo lenta e non capisco cosa sia successo",2.0,com
+"richiesta di documentazione via mail, mi interesserebbe una consulenza sulla sicurezza informatica, perchè abbiamo avuto diversi problemi questo mese e mi servirebbe il prima possibile",1.6666666666666667,com
+"salve, potrei avere informazioni sui vostri abbonamenti? e non capisco cosa sia successo",1.3333333333333333,com
+"problema non ancora risolto, mi dice:servizio disattivato automaticamente e dovrei concludere entro oggi il contratto, ho bisogno di parlare subito ocn un referente",2.3333333333333335,t
+"necessito copia fattura, vorrei attivare la versione di prova del vostro software e attendo vostra risposta, spero che il mio messaggio sia abbastanza esaustivo",2.0,com
+"salve, mi interesserebbe una consulenza sulla sicurezza informatica, perchè abbiamo avuto diversi problemi questo mese e potete verificare quando possibile?",1.3333333333333333,com
+"omissione dati, mi interessa la proposta mandata via e-mail e dovrei concludere entro oggi il contratto, ho bisogno di parlare subito ocn un referente",2.3333333333333335,com
+"qualcosa non funziona, non so cosa sia successo ma si è bloccato tutto e saluti",2.0,t
+"fattura, mi interessano i vostri prodotti per la sicurezza e è abbastanza urgente",1.3333333333333333,com
+"scadenza, la fattura non è corretta e mi servirebbe il prima possibile",2.0,com
+"buongiorno, devo segnalare alcune problematiche, mi interesserebbe una consulenza sulla sicurezza informatica, perchè abbiamo avuto diversi problemi questo mese e saluti",1.6666666666666667,t
+"scadenza, è tutto rallentato, così non riesco a lavorare e non è la prima volta che succede",2.6666666666666665,t
+"ritardo pagamento, potrei avere informazioni sui vostri abbonamenti? e non capisco cosa sia successo",1.6666666666666667,com
+"necessito copia fattura, potete farmi un'offerta per più licenze? e distinti saluti",1.6666666666666667,com
+"urgente, non so cosa sia successo ma si è bloccato tutto e distinti saluti",2.3333333333333335,t
+"problema non ancora risolto, mi interessano i vostri prodotti per la sicurezza e da ieri non funziona",1.6666666666666667,t
+"pagamento, mi interessa passare al piano aziendale e non capisco cosa sia successo",2.0,com
+"errore 500 durante il salvataggio fattura, il sistema segnala un attacco e distinti saluti",2.0,t
+"problema non ancora risolto, il sistema segnala un attacco e ne potete parlare con l'ufficio tecnico informatico? buonasera",2.0,t
+"account bloccato , vorrei aggiungere più dispositivi al mio abbonamento e da qualche giorno succede questo problema",1.6666666666666667,t
+"urgente, mi dice:servizio disattivato automaticamente e non capisco cosa sia successo",2.3333333333333335,t
+"pagamento, mi interessa passare al piano aziendale e distinti saluti",1.6666666666666667,com
+"qualcosa non funziona, è tutto rallentato, così non riesco a lavorare e è abbastanza urgente",2.3333333333333335,t
+"richiesta informazioni, avrei bisogno di un preventivo per la mia azienda entro oggi e dovrei concludere entro oggi il contratto, ho bisogno di parlare subito ocn un referente",2.3333333333333335,com
+"ritardo pagamento, ho bisogno della fattura e ne potete parlare con l'ufficio tecnico informatico? buonasera",1.6666666666666667,am
+"account bloccato , la fattura non è corretta e potete verificare quando possibile?",1.6666666666666667,am
+"omissione dati, vorrei un preventivo per i vostri servizi e potete verificare quando possibile?",1.3333333333333333,am
+"buongiorno, devo segnalare alcune problematiche, non riesco a navigare e da qualche giorno succede questo problema",1.6666666666666667,t
+"problema non ancora risolto, metodo di pagamento non funziona e da ieri non funziona",2.0,t
+"scadenza, succede qualcosa di strano, potete mandare un tecnico? preferirei parlarne a voce e dovrei concludere entro oggi il contratto, ho bisogno di parlare subito ocn un referente",3.0,com
+"salve, mi interessano i vostri prodotti per la sicurezza e da qualche giorno succede questo problema",1.0,com
+"urgente, mi interessa passare al piano aziendale e da qualche giorno succede questo problema",2.0,t
+"egregio direttore , la fattura non è corretta e non è la prima volta che succede",1.3333333333333333,am
+"richiesta di documentazione via mail, mi interessa la proposta sul sito e scrivete, per favore, direttamente all'ufficio amministrtivo contabile",1.3333333333333333,am
+"ritardo pagamento, i dati di fatturazione sono errati, richiedo copia dei dati e saluti",1.3333333333333333,am
+"urgente, metodo di pagamento non funziona e saluti",2.0,t
+"buongiorno, devo segnalare alcune problematiche, succede qualcosa di strano, potete mandare un tecnico? preferirei parlarne a voce e non è urgente ma vorrei risolvere",2.0,t
+"account bloccato , mi interessa la proposta mandata via e-mail e potete verificare quando possibile?",2.0,com
+"ritardo pagamento, mi interesserebbe una consulenza sulla sicurezza informatica, perchè abbiamo avuto diversi problemi questo mese e saluti",1.6666666666666667,com
+"account bloccato , mi interessa passare al piano aziendale e dovrei concludere entro oggi il contratto, ho bisogno di parlare subito ocn un referente",2.6666666666666665,com
+"salve, mi interessa la proposta mandata via e-mail e ne potete parlare con l'ufficio tecnico informatico? buonasera",1.3333333333333333,com
+"pagamento, mi da: licenza non riconosciuta e dovrei concludere entro oggi il contratto, ho bisogno di parlare subito ocn un referente",2.3333333333333335,t
+"fattura, metodo di pagamento non funziona e è abbastanza urgente",1.6666666666666667,t
+"egregio direttore , pagamento registrato ma servizio non attivo e saluti",1.3333333333333333,am
+"scadenza, il sistema segnala un attacco e scrivete, per favore, direttamente all'ufficio amministrtivo contabile",2.6666666666666665,t
+"problema non ancora risolto, non trovo la fattura del mese scorso,è possibile richiedere una copia? e saluti",1.3333333333333333,t
+"ritardo pagamento, ho bisogno della fattura e scrivete, per favore, direttamente all'ufficio amministrtivo contabile",2.0,am
+"salve, vorrei aggiungere più dispositivi al mio abbonamento e dovrei concludere entro oggi il contratto, ho bisogno di parlare subito ocn un referente",1.6666666666666667,com
+"ritardo pagamento, i dati di fatturazione sono errati, richiedo copia dei dati e per favore, fate presto",2.0,am
+"problema non ancora risolto, potrei avere informazioni sui vostri abbonamenti? e non è urgente ma vorrei risolvere",1.3333333333333333,com
+"problemi, vorrei un preventivo per il vostro antivirus e da ieri non funziona",1.6666666666666667,t
+"richiesta informazioni, mi interessano i vostri prodotti per la sicurezza e da qualche giorno succede questo problema",1.0,com
+"qualcosa non funziona, mi interessa la proposta sul sito e non capisco cosa sia successo",1.6666666666666667,com
+"voorei aggiornare l'abbonamento, non riesco a navigare e il problema è serio, sono bloccati tutti i pagamenti e ho delle scadenze, fate presto",2.0,t
+"richiesta di documentazione via mail, il server non va e è abbastanza urgente",2.0,t
+"problemi, pagamento temporaneamente rifiutato e potete verificare quando possibile?",1.3333333333333333,am
+"qualcosa non funziona, fate anche servizi di consulenza? saremmo interessati e dovrei concludere entro oggi il contratto, ho bisogno di parlare subito ocn un referente",2.0,com
+"manca la firma, blocca programmi legittimi e non capisco cosa sia successo",2.0,t
+"buongiorno, devo segnalare alcune problematiche, rinnovo abbonamento non effettuato e da ieri non funziona",1.6666666666666667,t
+"salve, i dati di fatturazione sono errati, richiedo copia dei dati e scrivete, per favore, direttamente all'ufficio amministrtivo contabile",1.3333333333333333,am
+"richiesta informazioni, vorrei attivare la versione di prova del vostro software e è abbastanza urgente",1.3333333333333333,com
+"fattura, vorrei un preventivo per i vostri servizi e attendo vostra risposta, spero che il mio messaggio sia abbastanza esaustivo",1.3333333333333333,com
+"problemi, cade continuamente la connessione e non è urgente ma vorrei risolvere",1.6666666666666667,t
+"qualcosa non funziona, metodo di pagamento non funziona e scrivete, per favore, direttamente all'ufficio amministrtivo contabile",2.0,t
+"problemi, vorrei sapere se ci sono sconti sul rinnovo e non è urgente ma vorrei risolvere",1.3333333333333333,com
+"buonasera, potete farmi un'offerta per più licenze? e non è la prima volta che succede",1.3333333333333333,com
+"problema non ancora risolto, è tutto rallentato, così non riesco a lavorare e ne potete parlare con l'ufficio tecnico informatico? buonasera",2.0,t
+"problema non ancora risolto, è tutto rallentato, così non riesco a lavorare e attendo vostra risposta, spero che il mio messaggio sia abbastanza esaustivo",2.3333333333333335,t
+"scadenza, cade continuamente la connessione e attendo vostra risposta, spero che il mio messaggio sia abbastanza esaustivo",2.3333333333333335,t
+"problemi, mi interessa passare al piano aziendale e il problema è serio, sono bloccati tutti i pagamenti e ho delle scadenze, fate presto",2.3333333333333335,com
+"salve, mi interessa passare al piano aziendale e ne potete parlare con l'ufficio tecnico informatico? buonasera",1.3333333333333333,com
+"errore 500 durante il salvataggio fattura, ho bisogno della fattura e ne potete parlare con l'ufficio tecnico informatico? buonasera",1.6666666666666667,t
+"problema non ancora risolto, vorrei sapere se ci sono sconti sul rinnovo e non è urgente ma vorrei risolvere",1.3333333333333333,com
+"richiesta informazioni, mi da: licenza non riconosciuta e distinti saluti",1.3333333333333333,com
+"qualcosa non funziona, mi interessa la proposta sul sito e ne potete parlare con l'ufficio tecnico informatico? buonasera",1.3333333333333333,t
+"pagamento, mi interessano i vostri prodotti per la sicurezza e non è la prima volta che succede",1.6666666666666667,com
+"richiesta di documentazione via mail, mi interessa la proposta mandata via e-mail e non è la prima volta che succede",1.6666666666666667,com
+"qualcosa non funziona, scansione troppo lenta e saluti",1.3333333333333333,t
+"salve, metodo di pagamento non funziona e potete verificare quando possibile?",1.3333333333333333,t
+"salve, l'importo non corrisponde, errore, è da rivedere e mi servirebbe il prima possibile",1.3333333333333333,com
+"omissione dati, rinnovo abbonamento non effettuato e dovrei concludere entro oggi il contratto, ho bisogno di parlare subito ocn un referente",2.0,am
+"necessito copia fattura, succede qualcosa di strano, potete mandare un tecnico? preferirei parlarne a voce e il problema è serio, sono bloccati tutti i pagamenti e ho delle scadenze, fate presto",3.0,am
+"errore 500 durante il salvataggio fattura, mi interessa la proposta sul sito e potete verificare quando possibile?",1.3333333333333333,com
+"account bloccato , vorrei sapere se ci sono sconti sul rinnovo e mi servirebbe il prima possibile",2.0,com
+"richiesta informazioni, mi interessano i vostri prodotti per la sicurezza e grazie e scusate per il disturbo",1.0,com
+"fattura, potrei avere informazioni sui vostri abbonamenti? e scrivete, per favore, direttamente all'ufficio amministrtivo contabile",1.3333333333333333,am
+"necessito copia fattura, mi interesserebbe una consulenza sulla sicurezza informatica, perchè abbiamo avuto diversi problemi questo mese e per favore, fate presto",2.6666666666666665,com
+"omissione dati, la fattura non è corretta e il problema è serio, sono bloccati tutti i pagamenti e ho delle scadenze, fate presto",2.0,am
+"voorei aggiornare l'abbonamento, potrei avere informazioni sui vostri abbonamenti? e dovrei concludere entro oggi il contratto, ho bisogno di parlare subito ocn un referente",1.6666666666666667,com
+"errore 500 durante il salvataggio fattura, mi dice:servizio disattivato automaticamente e scrivete, per favore, direttamente all'ufficio amministrtivo contabile",2.0,t
+"problema non ancora risolto, avrei bisogno di un preventivo per la mia azienda entro oggi e non è la prima volta che succede",2.3333333333333335,t
+"pagamento, metodo di pagamento non funziona e distinti saluti",1.6666666666666667,t
+"fattura, mi dice:servizio disattivato automaticamente e distinti saluti",1.3333333333333333,t
+"account bloccato , rinnovo abbonamento non effettuato e saluti",1.6666666666666667,t
+"urgente, avrei bisogno di un preventivo per la mia azienda entro oggi e non è la prima volta che succede",2.6666666666666665,t
+"richiesta di documentazione via mail, vorrei sapere se ci sono sconti sul rinnovo e saluti",1.0,com
+"salve, vorrei sapere se ci sono sconti sul rinnovo e scrivete, per favore, direttamente all'ufficio amministrtivo contabile",1.3333333333333333,com
+"errore 500 durante il salvataggio fattura, non so cosa sia successo ma si è bloccato tutto e è abbastanza urgente",2.3333333333333335,t
+"richiesta informazioni, vorrei aggiungere più dispositivi al mio abbonamento e ne potete parlare con l'ufficio tecnico informatico? buonasera",1.0,com
+"scadenza, iva sbagliata e ne ho bisogno entro oggi",2.6666666666666665,am
+"qualcosa non funziona, mi interesserebbe una consulenza sulla sicurezza informatica, perchè abbiamo avuto diversi problemi questo mese e mi servirebbe il prima possibile",2.0,com
+"qualcosa non funziona, scansione troppo lenta e non è urgente ma vorrei risolvere",1.3333333333333333,t
+"richiesta informazioni, potrei avere informazioni sui vostri abbonamenti? e ne potete parlare con l'ufficio tecnico informatico? buonasera",1.0,com
+"necessito copia fattura, mi interessa la proposta sul sito e da qualche giorno succede questo problema",1.6666666666666667,com
+"richiesta di documentazione via mail, potrei avere informazioni sui vostri abbonamenti? e ne potete parlare con l'ufficio tecnico informatico? buonasera",1.0,com
+"scadenza, potrei avere informazioni sui vostri abbonamenti? e per favore, fate presto",2.3333333333333335,com
+"omissione dati, pagamento registrato ma servizio non attivo e non è urgente ma vorrei risolvere",1.6666666666666667,am
+"fattura, ho bisogno della fattura e non è la prima volta che succede",1.6666666666666667,am
+"voorei aggiornare l'abbonamento, è tutto rallentato, così non riesco a lavorare e per favore, fate presto",2.3333333333333335,t
+"pagamento, blocca programmi legittimi e grazie e scusate per il disturbo",2.0,am
