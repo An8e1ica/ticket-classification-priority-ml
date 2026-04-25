@@ -21,18 +21,20 @@ Il progetto consta di sette componenti:
 
 ## Come usare il progetto
 
+ Il progetto va eseguito in locale. Il database SQLite è incluso a scopo dimostrativo e può essere consultato tramite lettura_tickets.py oppure con un visualizzatore SQLite.
+ 
 1. Generare il dataset:
    python generatore_ticket.py
 
 2. Addestrare il modello:
    python model.py 
 
-3. valutare il modello, precisioe, accurateza e tickets di prova
+3. valutare il modello, precisione, accurateza e tickets di prova
    python main.py
 
 4. usare l'interfaccia:
    python gui.py
-5. leggere in formato dataframe il databse costruito: lettura_tickets
+5. leggere in formato dataframe il databse costruito: lettura_tickets.
 
 ## Requisiti 
  
