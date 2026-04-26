@@ -24,7 +24,7 @@ if __name__ == "__main__":
     print("Distribuzione delle classi per priorità")
     print(df["priority_label"].value_counts())
 
-# modello LogisticRegression
+# valuto modello LogisticRegression
     print("ecco le valutazioni della lr:")
 
     print("Accuracy categoria lr:", accuracy_score(yc_test, y_pred_cat_lr))
@@ -116,7 +116,7 @@ if __name__ == "__main__":
     print("Categoria con Naives_Bayes:", predict_category_nb(testo3))
     print("Priorità con Naives_Bayes:", predict_priority_nb(testo3))
 
-    #calclo della distribuzione delle classi, utile per notare sbilanciamenti
+    #calcolo della distribuzione delle classi, utile per notare sbilanciamenti
     print(" \n")
     print("TRAIN priority:")
     print(yp_train.value_counts())
